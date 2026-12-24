@@ -1,0 +1,120 @@
+
+<div class="tasks-wrapper">
+
+    <!-- PAGE HEADER -->
+    <div class="tasks-header">
+        <div>
+            <h1>My Tasks</h1>
+            <p>Organize your work and track your progress.</p>
+        </div>
+
+        <button class="btn-primary-custom" id="add-task-button">
+            <i class="bi bi-plus-lg"></i>
+            Add New Task
+        </button>
+    </div>
+
+    <!-- TASK SUMMARY -->
+    <section class="task-summary-grid">
+
+        <div class="task-summary-card">
+            <div class="summary-icon total-summary">
+                <i class="bi bi-list-task"></i>
+            </div>
+            <div>
+                <p>Total Tasks</p>
+                <h2 id="task-total-count">0</h2>
+            </div>
+        </div>
+
+        <div class="task-summary-card">
+            <div class="summary-icon completed-summary">
+                <i class="bi bi-check-circle"></i>
+            </div>
+            <div>
+                <p>Completed</p>
+                <h2 id="task-completed-count">0</h2>
+            </div>
+        </div>
+
+        <div class="task-summary-card">
+            <div class="summary-icon pending-summary">
+                <i class="bi bi-clock"></i>
+            </div>
+            <div>
+                <p>Pending</p>
+                <h2 id="task-pending-count">0</h2>
+            </div>
+        </div>
+
+        <div class="task-summary-card">
+            <div class="summary-icon overdue-summary">
+                <i class="bi bi-exclamation-circle"></i>
+            </div>
+            <div>
+                <p>Overdue</p>
+                <h2 id="task-overdue-count">0</h2>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- TASK FILTERS -->
+    <section class="tasks-filter-section">
+
+        <div class="task-filter-buttons">
+
+            <button class="task-filter active" data-filter="all">
+                All Tasks
+            </button>
+
+            <button class="task-filter" data-filter="pending">
+                Pending
+            </button>
+
+            <button class="task-filter" data-filter="in-progress">
+                In Progress
+            </button>
+
+            <button class="task-filter" data-filter="completed">
+                Completed
+            </button>
+
+        </div>
+
+        <select id="task-priority-filter">
+            <option value="all">All Priorities</option>
+            <option value="high">High Priority</option>
+            <option value="medium">Medium Priority</option>
+            <option value="low">Low Priority</option>
+        </select>
+
+    </section>
+
+    <!-- TASK LIST -->
+    <section class="tasks-list-section">
+
+        <div class="tasks-list-header">
+            <h3>All Tasks</h3>
+            <span id="displayed-task-count">0 Tasks</span>
+        </div>
+
+        <!-- REUSABLE TASK CARD TEMPLATE -->
+        <div id="task-card-template-container" hidden></div>
+
+        <!-- TASKS WILL BE RENDERED HERE -->
+        <div id="tasks-list-container"></div>
+
+        <!-- EMPTY STATE -->
+        <div id="empty-tasks-message" hidden>
+            <i class="bi bi-clipboard-check"></i>
+            <h3>No tasks found</h3>
+            <p>Try changing your filters or create a new task.</p>
+        </div>
+
+    </section>
+
+    <!-- TASK MODAL CONTAINER -->
+    <div id="task-modal-container"></div>
+
+</div>

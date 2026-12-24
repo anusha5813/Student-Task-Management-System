@@ -1,0 +1,81 @@
+
+<div class="progress-card">
+
+    <div class="component-header">
+        <div>
+            <h3>Task Progress</h3>
+            <p>Your productivity for the selected month</p>
+        </div>
+
+        <div class="component-menu">
+            <button type="button"
+                    class="menu-button"
+                    id="task-progress-menu-button"
+                    aria-label="Task Progress options"
+                    aria-expanded="false">
+                <i class="bi bi-three-dots"></i>
+            </button>
+
+            <div class="component-dropdown"
+                 id="task-progress-dropdown"
+                 hidden>
+
+                <button type="button" data-progress-action="reset">
+                    <i class="bi bi-arrow-counterclockwise"></i>
+                    Reset Chart
+                </button>
+
+                <button type="button" data-progress-action="view-tasks">
+                    <i class="bi bi-list-task"></i>
+                    View All Tasks
+                </button>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="progress-content">
+
+        <div class="progress-circle"
+             id="progress-circle"
+             style="--progress: 0%; --progress-color: var(--primary-color);">
+
+            <div class="progress-inner">
+                <h2 id="progress-percentage">0%</h2>
+                <span id="progress-label">Completed</span>
+            </div>
+
+        </div>
+
+        <div class="progress-details">
+
+            <button type="button"
+                    class="progress-item"
+                    data-progress-status="completed"
+                    aria-pressed="false">
+                <span class="progress-dot completed-dot"></span>
+                <span>Completed</span>
+                <strong id="progress-completed">0</strong>
+            </button>
+
+            <button type="button"
+                    class="progress-item"
+                    data-progress-status="in-progress"
+                    aria-pressed="false">
+                <span class="progress-dot ongoing-dot"></span>
+                <span>In Progress</span>
+                <strong id="progress-ongoing">0</strong>
+            </button>
+
+            <button type="button"
+                    class="progress-item"
+                    data-progress-status="pending"
+                    aria-pressed="false">
+                <span class="progress-dot pending-dot"></span>
+                <span>Pending</span>
+                <strong id="progress-pending">0</strong>
+            </button>
+
+        </div>
+    </div>
+</div>

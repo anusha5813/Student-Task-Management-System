@@ -1,0 +1,198 @@
+
+<div class="profile-wrapper">
+
+    <!-- PAGE HEADER -->
+    <div class="profile-header">
+        <div>
+            <h2>My Profile</h2>
+            <p>Manage your personal and academic information.</p>
+        </div>
+
+        <button type="button" id="edit-profile-button">
+            <i class="bi bi-pencil-square"></i>
+            Edit Profile
+        </button>
+    </div>
+
+    <!-- MAIN PROFILE CONTENT -->
+    <div class="profile-content">
+
+        <!-- LEFT PROFILE CARD -->
+        <div class="profile-card">
+
+            <div class="profile-cover"></div>
+
+            <div class="profile-avatar-section">
+
+                <div class="profile-avatar">
+
+                    <span id="profile-avatar-letter">S</span>
+
+                    <img
+                        id="profile-image"
+                        alt="Profile picture"
+                        hidden
+                    >
+
+                </div>
+
+                <h3 id="profile-display-name">Student Name</h3>
+
+                <p id="profile-display-course">Student</p>
+
+            </div>
+
+            <div class="profile-card-details">
+
+                <div>
+                    <i class="bi bi-envelope"></i>
+                    <span id="profile-display-email">student@example.com</span>
+                </div>
+
+                <div>
+                    <i class="bi bi-mortarboard"></i>
+                    <span id="profile-display-college">Your College</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT PERSONAL INFORMATION CARD -->
+        <div class="profile-form-card">
+
+            <div class="profile-form-heading">
+                <h3>Personal Information</h3>
+                <p>Update your profile details below.</p>
+            </div>
+
+            <form id="profile-form">
+
+                <!-- PROFILE IMAGE UPLOAD -->
+                <div class="profile-image-upload">
+
+                    <label for="profile-picture-input">
+                        Profile Picture
+                    </label>
+
+                    <input
+                        type="file"
+                        id="profile-picture-input"
+                        accept="image/*"
+                        disabled
+                    >
+
+                    <small>
+                        Choose an image to preview your profile picture.
+                    </small>
+
+                </div>
+
+                <!-- PROFILE INPUT FIELDS -->
+                <div class="profile-form-grid">
+
+                    <div class="profile-form-group">
+                        <label for="profile-name">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="profile-name"
+                            value="Student Name"
+                            placeholder="Enter your full name"
+                            maxlength="100"
+                            required
+                            disabled
+                        >
+                    </div>
+
+                    <div class="profile-form-group">
+                        <label for="profile-email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="profile-email"
+                            value="student@example.com"
+                            placeholder="Enter your email"
+                            required
+                            disabled
+                        >
+                    </div>
+
+                    <div class="profile-form-group">
+                        <label for="profile-phone">Phone Number</label>
+
+                        <input
+                            type="tel"
+                            id="profile-phone"
+                            placeholder="Enter phone number"
+                            maxlength="15"
+                            disabled
+                        >
+                    </div>
+
+                    <div class="profile-form-group">
+                        <label for="profile-course">Course / Branch</label>
+
+                        <input
+                            type="text"
+                            id="profile-course"
+                            placeholder="Enter your course"
+                            disabled
+                        >
+                    </div>
+
+                    <div class="profile-form-group">
+                        <label for="profile-college">College Name</label>
+
+                        <input
+                            type="text"
+                            id="profile-college"
+                            placeholder="Enter college name"
+                            disabled
+                        >
+                    </div>
+
+                    <div class="profile-form-group">
+                        <label for="profile-year">Academic Year</label>
+
+                        <select id="profile-year" disabled>
+                            <option value="">Select academic year</option>
+                            <option value="1st Year">1st Year</option>
+                            <option value="2nd Year">2nd Year</option>
+                            <option value="3rd Year">3rd Year</option>
+                            <option value="4th Year">4th Year</option>
+                            <option value="Graduate">Graduate</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <!-- FORM ACTIONS: ALWAYS VISIBLE -->
+                <div class="profile-form-actions">
+
+                    <button
+                        type="button"
+                        id="cancel-profile-button"
+                        disabled
+                    >
+                        Cancel
+                    </button>
+
+                    <button
+                        type="submit"
+                        id="save-profile-button"
+                        disabled
+                    >
+                        <i class="bi bi-check-lg"></i>
+                        Save Changes
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>

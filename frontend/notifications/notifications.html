@@ -1,0 +1,52 @@
+
+<div class="notifications-page">
+
+    <div class="notifications-page-header">
+        <div>
+            <h2>Notifications</h2>
+            <p>Stay updated with your tasks and deadlines.</p>
+        </div>
+
+        <button id="mark-all-read" class="mark-all-button" type="button">
+            <i class="bi bi-check2-all"></i> Mark all as read
+        </button>
+    </div>
+
+    <div class="notification-summary">
+
+        <div class="notification-summary-card">
+            <span>Total Notifications</span>
+            <h3 id="total-notifications">0</h3>
+        </div>
+
+        <div class="notification-summary-card">
+            <span>Unread</span>
+            <h3 id="unread-notifications">0</h3>
+        </div>
+
+        <div class="notification-summary-card">
+            <span>Read</span>
+            <h3 id="read-notifications">0</h3>
+        </div>
+
+    </div>
+
+    <div class="notification-list-header">
+        <h3>Recent Notifications</h3>
+
+        <select id="notification-filter">
+            <option value="all">All Notifications</option>
+            <option value="unread">Unread</option>
+            <option value="read">Read</option>
+        </select>
+    </div>
+
+    <div id="notifications-list" class="notifications-list"></div>
+
+    <div id="no-notifications" class="no-notifications" hidden>
+        <i class="bi bi-bell-slash"></i>
+        <h3>No notifications found</h3>
+        <p>You're all caught up!</p>
+    </div>
+
+</div>

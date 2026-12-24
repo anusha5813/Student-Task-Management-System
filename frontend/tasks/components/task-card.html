@@ -1,0 +1,76 @@
+
+<!-- REUSABLE TASK CARD TEMPLATE -->
+
+<template id="task-card-template">
+
+    <div class="task-card">
+
+        <div class="task-card-main">
+
+            <!-- TASK STATUS CHECKBOX -->
+            <button
+                type="button"
+                class="task-card-checkbox"
+                data-action="toggle-status"
+                title="Change task status"
+                aria-label="Change task status">
+
+                <i class="bi bi-circle"></i>
+
+            </button>
+
+            <!-- TASK DETAILS -->
+            <div class="task-card-details">
+
+                <h4 class="task-title"></h4>
+
+                <p class="task-description"></p>
+
+                <div class="task-card-meta">
+
+                    <span class="task-subject">
+                        <i class="bi bi-book"></i>
+                    </span>
+
+                    <span class="task-due-date">
+                        <i class="bi bi-calendar3"></i>
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- TASK ACTIONS -->
+        <div class="task-card-actions">
+
+            <span class="priority-badge"></span>
+
+            <span class="status-badge"></span>
+
+            <button
+                type="button"
+                class="task-action-button"
+                title="Edit task"
+                data-action="edit">
+
+                <i class="bi bi-pencil"></i>
+
+            </button>
+
+            <button
+                type="button"
+                class="task-action-button delete-action"
+                title="Delete task"
+                data-action="delete">
+
+                <i class="bi bi-trash"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</template>

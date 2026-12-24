@@ -1,0 +1,84 @@
+
+<div class="calendar-wrapper">
+
+    <!-- Calendar Header -->
+    <div class="calendar-header">
+        <div>
+            <h2>Calendar</h2>
+            <p>Manage your tasks and deadlines by date.</p>
+        </div>
+
+        <div class="calendar-navigation">
+
+            <button id="previous-month"
+                    type="button"
+                    aria-label="Previous month">
+                <i class="bi bi-chevron-left"></i>
+            </button>
+
+            <h3 id="current-month">November 2026</h3>
+
+            <button id="next-month"
+                    type="button"
+                    aria-label="Next month">
+                <i class="bi bi-chevron-right"></i>
+            </button>
+
+            <button id="today-button" type="button">
+                Today
+            </button>
+
+        </div>
+    </div>
+
+    <!-- Calendar Content -->
+    <div class="calendar-content">
+
+        <div class="calendar-main">
+
+            <!-- Calendar Legend -->
+            <div class="calendar-legend">
+                <span><i class="legend-dot pending"></i> Pending</span>
+                <span><i class="legend-dot in-progress"></i> In Progress</span>
+                <span><i class="legend-dot completed"></i> Completed</span>
+            </div>
+
+            <!-- Week Days -->
+            <div class="calendar-grid calendar-weekdays">
+                <div>Sun</div>
+                <div>Mon</div>
+                <div>Tue</div>
+                <div>Wed</div>
+                <div>Thu</div>
+                <div>Fri</div>
+                <div>Sat</div>
+            </div>
+
+            <!-- Calendar Dates -->
+            <div class="calendar-grid calendar-dates"
+                 id="calendar-dates">
+                <!-- Dates generated using JavaScript -->
+            </div>
+
+        </div>
+
+        <!-- Selected Date Tasks -->
+        <aside class="calendar-task-panel">
+
+            <div class="calendar-task-header">
+                <h3>Tasks</h3>
+                <span id="selected-task-count">0 Tasks</span>
+            </div>
+
+            <h4 id="selected-date">Select a date</h4>
+
+            <div id="calendar-task-list">
+                <p class="calendar-empty-message">
+                    Select a date to view its tasks.
+                </p>
+            </div>
+
+        </aside>
+
+    </div>
+</div>

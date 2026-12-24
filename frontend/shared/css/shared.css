@@ -1,0 +1,605 @@
+
+/* ==========================================
+   STUDENT TASK MANAGEMENT SYSTEM
+   SHARED STYLESHEET
+========================================== */
+
+/* DESIGN VARIABLES */
+
+:root {
+    --primary-color: #3155d9;
+    --primary-hover: #2445c5;
+
+    --sidebar-bg: #111d3a;
+    --sidebar-text: #ffffff;
+
+    --background-color: #f4f6fd;
+    --surface-color: #ffffff;
+
+    --text-primary: #17213b;
+    --text-secondary: #68738b;
+
+    --success-color: #16a36a;
+    --warning-color: #f59e0b;
+    --danger-color: #ef4444;
+
+    --border-color: #e6eaf2;
+
+    --card-radius: 16px;
+    --small-radius: 10px;
+
+    --card-shadow: 0 4px 14px rgba(20, 35, 75, 0.07);
+}
+
+/* ==========================================
+   GLOBAL RESET
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--background-color);
+    color: var(--text-primary);
+    overflow: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+/* ==========================================
+   MAIN APPLICATION LAYOUT
+========================================== */
+
+.app-container {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    min-height: 0;
+    overflow: hidden;
+}
+
+/* ==========================================
+   SIDEBAR
+========================================== */
+
+.sidebar {
+    width: 260px;
+    min-width: 260px;
+    height: 100%;
+    background: var(--sidebar-bg);
+    color: var(--sidebar-text);
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.sidebar-content {
+    height: 100%;
+    min-height: 0;
+    padding: 18px 14px;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow-y: auto;
+    scrollbar-width: thin;
+}
+
+/* BRAND */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 0 8px;
+    margin-bottom: 24px;
+
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.brand i {
+    font-size: 32px;
+    color: #647cff;
+}
+
+/* SIDEBAR NAVIGATION */
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 11px 12px;
+
+    color: #ffffff;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    transition: background 0.2s ease;
+}
+
+.menu-item i {
+    font-size: 19px;
+}
+
+.menu-item:hover,
+.menu-item.active {
+    background: #354fc4;
+    color: #ffffff;
+}
+
+/* SIDEBAR BOTTOM */
+
+.sidebar-bottom {
+    margin-top: auto;
+}
+
+.productivity-card {
+    margin-top: 12px;
+    padding: 12px 8px;
+
+    background: #292d72;
+    border-radius: 12px;
+
+    color: #ffffff;
+    text-align: center;
+}
+
+.productivity-card i {
+    font-size: 27px;
+    color: #9a91ff;
+}
+
+.productivity-card h5 {
+    margin-top: 7px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.productivity-card span {
+    font-size: 12px;
+}
+
+/* ==========================================
+   MAIN CONTENT AREA
+========================================== */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    min-height: 0;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+}
+
+/* ==========================================
+   TOP NAVBAR
+========================================== */
+
+.navbar-container {
+    height: 72px;
+    min-height: 72px;
+
+    padding: 0 24px;
+
+    background: var(--surface-color);
+    border-bottom: 1px solid var(--border-color);
+
+    display: flex;
+    align-items: center;
+
+    flex-shrink: 0;
+}
+
+.top-navbar {
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+    gap: 24px;
+}
+
+/* MENU TOGGLE */
+
+.menu-toggle {
+    border: none;
+    background: transparent;
+
+    font-size: 26px;
+    color: var(--text-primary);
+
+    cursor: pointer;
+}
+
+/* SEARCH BOX */
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    flex: 1;
+    max-width: 900px;
+
+    padding: 11px 16px;
+
+    background: #f0f2f8;
+    border-radius: 12px;
+}
+
+.search-box i {
+    color: var(--text-secondary);
+}
+
+.search-box input {
+    width: 100%;
+    min-width: 0;
+
+    border: none;
+    outline: none;
+    background: transparent;
+
+    color: var(--text-primary);
+    font-size: 14px;
+}
+
+.search-box input::placeholder {
+    color: #8b95a8;
+}
+
+/* NAVBAR ACTIONS */
+
+.navbar-actions {
+    margin-left: auto;
+
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+/* NOTIFICATION BUTTON */
+
+.notification-button {
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    background: transparent;
+
+    font-size: 23px;
+    color: var(--text-primary);
+
+    cursor: pointer;
+}
+
+/* NOTIFICATION DOT */
+
+.notification-dot {
+    position: absolute;
+    top: 1px;
+    right: 0;
+
+    width: 9px;
+    height: 9px;
+
+    border-radius: 50%;
+    background: #ef4444;
+}
+
+/* NOTIFICATION COUNT */
+
+.notification-count {
+    position: absolute;
+    top: -7px;
+    right: -8px;
+
+    min-width: 17px;
+    height: 17px;
+    padding: 0 4px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #e34b4b;
+    color: #ffffff;
+
+    border: 2px solid #ffffff;
+    border-radius: 20px;
+
+    font-size: 9px;
+    font-weight: 700;
+}
+
+/* USER PROFILE */
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.user-avatar {
+    width: 40px;
+    height: 40px;
+
+    display: grid;
+    place-items: center;
+
+    background: #dce5ff;
+    color: var(--primary-color);
+
+    border-radius: 50%;
+    font-weight: 700;
+}
+
+.user-details {
+    display: flex;
+    flex-direction: column;
+    font-size: 13px;
+}
+
+.user-details small {
+    color: var(--text-secondary);
+}
+
+/* ==========================================
+   PAGE CONTENT
+========================================== */
+
+.page-content {
+    flex: 1;
+    min-height: 0;
+    min-width: 0;
+
+    padding: 20px 24px;
+
+    overflow: hidden;
+}
+
+/* ==========================================
+   WELCOME SECTION
+========================================== */
+
+.welcome-section {
+    margin-bottom: 18px;
+}
+
+.welcome-section h1 {
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.welcome-section p {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+/* ==========================================
+   REUSABLE CARDS
+========================================== */
+
+.common-card {
+    background: var(--surface-color);
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--card-radius);
+
+    padding: 18px;
+
+    box-shadow: var(--card-shadow);
+}
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.btn-primary-custom {
+    background: var(--primary-color);
+    color: #ffffff;
+
+    border: none;
+    border-radius: var(--small-radius);
+
+    padding: 10px 18px;
+
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: background 0.2s ease;
+}
+
+.btn-primary-custom:hover {
+    background: var(--primary-hover);
+}
+
+/* ==========================================
+   COMPACT DESKTOP LAYOUT
+========================================== */
+
+@media (min-width: 993px) {
+
+    .page-content {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #dashboard-container {
+        flex: 1;
+        min-height: 0;
+        min-width: 0;
+    }
+
+    .welcome-section {
+        margin-bottom: 16px;
+    }
+
+    .welcome-section h1 {
+        font-size: 23px;
+    }
+}
+
+/* ==========================================
+   SHORT DESKTOP SCREENS
+========================================== */
+
+@media (min-width: 993px) and (max-height: 750px) {
+
+    .navbar-container {
+        height: 62px;
+        min-height: 62px;
+    }
+
+    .page-content {
+        padding: 12px 18px;
+    }
+
+    .brand {
+        margin-bottom: 12px;
+    }
+
+    .menu-item {
+        padding: 8px 12px;
+    }
+
+    .productivity-card {
+        padding: 8px;
+    }
+
+    .productivity-card i {
+        font-size: 22px;
+    }
+
+    .welcome-section {
+        margin-bottom: 10px;
+    }
+
+    .welcome-section h1 {
+        font-size: 21px;
+    }
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 992px) {
+
+    body {
+        overflow: auto;
+    }
+
+    .app-container {
+        min-height: 100vh;
+        height: auto;
+        overflow: visible;
+    }
+
+    .sidebar {
+        width: 220px;
+        min-width: 220px;
+        height: auto;
+        min-height: 100vh;
+    }
+
+    .sidebar-content {
+        min-height: 100vh;
+        height: auto;
+    }
+
+    .main-content {
+        height: auto;
+        min-height: 100vh;
+        overflow: visible;
+    }
+
+    .page-content {
+        overflow: visible;
+        padding: 20px;
+    }
+
+    .navbar-container {
+        padding: 0 18px;
+    }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        display: none;
+    }
+
+    .main-content {
+        width: 100%;
+    }
+
+    .navbar-container {
+        height: 65px;
+        min-height: 65px;
+        padding: 0 15px;
+    }
+
+    .top-navbar {
+        gap: 12px;
+    }
+
+    .search-box {
+        display: none;
+    }
+
+    .navbar-actions {
+        gap: 12px;
+    }
+
+    .user-details {
+        display: none;
+    }
+
+    .page-content {
+        padding: 16px;
+    }
+
+    .welcome-section h1 {
+        font-size: 22px;
+    }
+}

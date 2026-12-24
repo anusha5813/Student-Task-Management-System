@@ -1,0 +1,112 @@
+
+<div class="reports-wrapper">
+
+    <!-- PAGE HEADER -->
+    <div class="reports-header">
+        <div>
+            <h2>Reports & Analytics</h2>
+            <p>Track your academic productivity and task performance.</p>
+        </div>
+
+        <button type="button" id="refresh-reports">
+            <i class="bi bi-arrow-clockwise"></i>
+            Refresh Reports
+        </button>
+    </div>
+
+    <!-- SUMMARY CARDS -->
+    <div class="report-summary-grid">
+
+        <div class="report-card">
+            <div class="report-icon purple">
+                <i class="bi bi-list-task"></i>
+            </div>
+            <div>
+                <span>Total Tasks</span>
+                <h3 id="report-total">0</h3>
+            </div>
+        </div>
+
+        <div class="report-card">
+            <div class="report-icon green">
+                <i class="bi bi-check-circle"></i>
+            </div>
+            <div>
+                <span>Completed</span>
+                <h3 id="report-completed">0</h3>
+            </div>
+        </div>
+
+        <div class="report-card">
+            <div class="report-icon orange">
+                <i class="bi bi-clock-history"></i>
+            </div>
+            <div>
+                <span>Pending</span>
+                <h3 id="report-pending">0</h3>
+            </div>
+        </div>
+
+        <div class="report-card">
+            <div class="report-icon red">
+                <i class="bi bi-exclamation-circle"></i>
+            </div>
+            <div>
+                <span>Overdue</span>
+                <h3 id="report-overdue">0</h3>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ANALYTICS SECTION -->
+    <div class="reports-analytics-grid">
+
+        <!-- COMPLETION PROGRESS -->
+        <div class="report-panel">
+            <h3>Task Completion</h3>
+            <p class="report-subtitle">Your overall task completion rate</p>
+
+            <div class="completion-content">
+                <div class="completion-circle" id="completion-circle">
+                    <div>
+                        <h2 id="completion-percentage">0%</h2>
+                        <span>Completed</span>
+                    </div>
+                </div>
+
+                <div class="completion-details">
+                    <div>
+                        <span class="status-indicator completed-indicator"></span>
+                        Completed
+                        <strong id="progress-completed">0</strong>
+                    </div>
+
+                    <div>
+                        <span class="status-indicator pending-indicator"></span>
+                        Pending
+                        <strong id="progress-pending">0</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PRIORITY DISTRIBUTION -->
+        <div class="report-panel">
+            <h3>Priority Distribution</h3>
+            <p class="report-subtitle">Tasks grouped by priority</p>
+
+            <div class="priority-report" id="priority-report"></div>
+        </div>
+
+    </div>
+
+    <!-- SUBJECT REPORT -->
+    <div class="report-panel subject-report-panel">
+        <h3>Subject-wise Task Distribution</h3>
+        <p class="report-subtitle">Number of tasks assigned to each subject</p>
+
+        <div id="subject-report"></div>
+    </div>
+
+</div>

@@ -1,0 +1,395 @@
+
+/* =========================================
+   NOTIFICATIONS PAGE
+========================================= */
+
+.notifications-page {
+    padding: 25px;
+    color: #252b42;
+}
+
+/* PAGE HEADER */
+
+.notifications-page-header,
+.notification-list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.notifications-page-header {
+    margin-bottom: 25px;
+}
+
+.notifications-page-header h2 {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.notifications-page-header p {
+    color: #858ba0;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* MARK ALL BUTTON */
+
+.mark-all-button {
+    border: none;
+    background: #6258d8;
+    color: white;
+    padding: 11px 16px;
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+.mark-all-button:hover {
+    background: #5147c5;
+}
+
+/* SUMMARY CARDS */
+
+.notification-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 28px;
+}
+
+.notification-summary-card {
+    background: white;
+    border: 1px solid #edf0f5;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.notification-summary-card span {
+    color: #858ba0;
+    font-size: 13px;
+}
+
+.notification-summary-card h3 {
+    font-size: 26px;
+    margin: 10px 0 0;
+    font-weight: 700;
+}
+
+/* NOTIFICATION FILTER */
+
+.notification-list-header {
+    margin-bottom: 15px;
+}
+
+.notification-list-header h3 {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.notification-list-header select {
+    padding: 9px 12px;
+    border: 1px solid #e5e8f0;
+    border-radius: 8px;
+    background: white;
+    color: #343b56;
+}
+
+/* NOTIFICATION LIST */
+
+.notifications-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* NOTIFICATION CARD */
+
+.notification-page-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: white;
+    border: 1px solid #edf0f5;
+    border-radius: 12px;
+    padding: 17px;
+}
+
+.notification-page-item.unread {
+    background: #f8f7ff;
+    border-left: 4px solid #6258d8;
+}
+
+.notification-page-icon {
+    width: 43px;
+    height: 43px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f0efff;
+    color: #6258d8;
+    font-size: 19px;
+    flex-shrink: 0;
+}
+
+.notification-page-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.notification-page-content h4 {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 5px;
+}
+
+.notification-page-content p {
+    color: #858ba0;
+    font-size: 12px;
+    margin: 0 0 6px;
+}
+
+.notification-page-content small {
+    color: #a0a5b3;
+    font-size: 11px;
+}
+
+/* NOTIFICATION ACTION BUTTONS */
+
+.notification-page-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.notification-page-actions button {
+    width: 34px;
+    height: 34px;
+    border: 1px solid #e8eaf1;
+    border-radius: 8px;
+    background: white;
+    color: #687087;
+    cursor: pointer;
+}
+
+.notification-page-actions button:hover {
+    background: #f0efff;
+    color: #6258d8;
+}
+
+/* EMPTY STATE */
+
+.no-notifications {
+    text-align: center;
+    padding: 55px 20px;
+    color: #858ba0;
+}
+
+.no-notifications i {
+    font-size: 35px;
+}
+
+.no-notifications h3 {
+    color: #343b56;
+    font-size: 17px;
+    margin-top: 12px;
+}
+
+/* CLICKABLE NOTIFICATIONS */
+
+.clickable-notification {
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.clickable-notification:hover {
+    background: #f0efff;
+}
+
+.clickable-notification h4:hover {
+    color: #6258d8;
+}
+
+/* =========================================
+   NOTIFICATION BELL DROPDOWN
+========================================= */
+
+/* Keep dropdown hidden initially */
+
+#notification-dropdown[hidden] {
+    display: none !important;
+}
+
+/* Display dropdown when bell is clicked */
+
+#notification-dropdown:not([hidden]) {
+    display: block !important;
+    position: fixed;
+    top: 75px;
+    right: 25px;
+    width: 360px;
+    max-height: 450px;
+    overflow-y: auto;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    z-index: 99999;
+}
+
+/* DROPDOWN HEADER */
+
+.notification-dropdown-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.notification-dropdown-header h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #252b42;
+}
+
+.notification-dropdown-header button {
+    border: none;
+    background: transparent;
+    color: #6258d8;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* DROPDOWN NOTIFICATION LIST */
+
+.notification-dropdown-list {
+    padding: 10px;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.notification-loading,
+.notification-empty {
+    text-align: center;
+    padding: 20px;
+    color: #858ba0;
+    font-size: 13px;
+}
+
+/* BELL NOTIFICATION ITEM */
+
+.bell-notification-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.bell-notification-item:hover {
+    background: #f0efff;
+}
+
+.bell-notification-item.unread {
+    background: #f8f7ff;
+}
+
+.bell-notification-icon {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f0efff;
+    color: #6258d8;
+    border-radius: 10px;
+    flex-shrink: 0;
+    font-size: 17px;
+}
+
+.bell-notification-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.bell-notification-content h4 {
+    margin: 0 0 5px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #252b42;
+}
+
+.bell-notification-content p {
+    margin: 0 0 5px;
+    font-size: 12px;
+    color: #858ba0;
+}
+
+.bell-notification-content small {
+    font-size: 11px;
+    color: #a0a5b3;
+}
+
+/* DROPDOWN FOOTER */
+
+.notification-dropdown-footer {
+    padding: 14px;
+    text-align: center;
+    border-top: 1px solid #eeeeee;
+}
+
+.notification-dropdown-footer a {
+    color: #6258d8;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.notification-dropdown-footer a:hover {
+    text-decoration: underline;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 700px) {
+
+    .notifications-page {
+        padding: 15px;
+    }
+
+    .notifications-page-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .notification-summary {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .notification-page-item {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .notification-page-actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+}
+
+@media (max-width: 500px) {
+
+    #notification-dropdown:not([hidden]) {
+        right: 10px;
+        width: calc(100% - 20px);
+        top: 70px;
+    }
+}

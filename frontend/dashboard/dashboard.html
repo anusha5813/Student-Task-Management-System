@@ -1,0 +1,130 @@
+
+<!-- =================================
+     STUDENT TASK MANAGEMENT DASHBOARD
+================================= -->
+
+<div class="dashboard-wrapper">
+
+    <!-- WELCOME SECTION -->
+    <section class="welcome-section">
+
+        <div class="welcome-text">
+            <h1>Hello, Student! 👋</h1>
+            <p>Here's what's happening with your tasks today.</p>
+        </div>
+
+        <div class="welcome-date">
+            <i class="bi bi-calendar3"></i>
+            <span id="current-date"></span>
+        </div>
+
+    </section>
+
+
+    <!-- MONTH FILTER -->
+    <section class="dashboard-month-filter">
+
+        <label for="dashboard-month">
+            <i class="bi bi-calendar-month"></i>
+            View Monthly Statistics
+        </label>
+
+        <input
+            type="month"
+            id="dashboard-month"
+            aria-label="Select month for task statistics"
+        >
+
+    </section>
+
+
+    <!-- =================================
+         DASHBOARD STATISTICS
+    ================================= -->
+
+    <section class="stats-grid">
+
+        <!-- TOTAL TASKS -->
+        <div class="stat-card">
+
+            <div class="stat-icon total-icon">
+                <i class="bi bi-list-task"></i>
+            </div>
+
+            <div class="stat-info">
+                <p>Total Tasks</p>
+                <h2 id="total-tasks">0</h2>
+                <span>Tasks due this month</span>
+            </div>
+
+        </div>
+
+
+        <!-- COMPLETED TASKS -->
+        <div class="stat-card">
+
+            <div class="stat-icon completed-icon">
+                <i class="bi bi-check-circle"></i>
+            </div>
+
+            <div class="stat-info">
+                <p>Completed</p>
+                <h2 id="completed-tasks">0</h2>
+                <span>Tasks completed</span>
+            </div>
+
+        </div>
+
+
+        <!-- PENDING TASKS -->
+        <div class="stat-card">
+
+            <div class="stat-icon pending-icon">
+                <i class="bi bi-clock-history"></i>
+            </div>
+
+            <div class="stat-info">
+                <p>Pending</p>
+                <h2 id="pending-tasks">0</h2>
+                <span>Tasks remaining</span>
+            </div>
+
+        </div>
+
+
+        <!-- OVERDUE TASKS -->
+        <div class="stat-card">
+
+            <div class="stat-icon overdue-icon">
+                <i class="bi bi-exclamation-circle"></i>
+            </div>
+
+            <div class="stat-info">
+                <p>Overdue</p>
+                <h2 id="overdue-tasks">0</h2>
+                <span>Past due date</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         DASHBOARD LOWER SECTION
+    ================================= -->
+
+    <section class="dashboard-lower-grid">
+
+        <!-- TASK PROGRESS COMPONENT -->
+        <div id="task-progress-container"></div>
+
+        <!-- UPCOMING DEADLINES COMPONENT -->
+        <div id="upcoming-deadlines-container"></div>
+
+        <!-- RECENT ACTIVITY COMPONENT -->
+        <div id="recent-activity-container"></div>
+
+    </section>
+
+</div>
